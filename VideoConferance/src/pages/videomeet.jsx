@@ -14,6 +14,7 @@ import MicOffIcon from '@mui/icons-material/MicOff';
 import ChatIcon from '@mui/icons-material/Chat';
 import ScreenShareIcon from '@mui/icons-material/ScreenShare';
 import StopScreenShareIcon from '@mui/icons-material/StopScreenShare'
+import server from '../environment';
 const server_url = server;
 let connections = {};
 export default function Videomeet() {
