@@ -14,7 +14,7 @@ import MicOffIcon from '@mui/icons-material/MicOff';
 import ChatIcon from '@mui/icons-material/Chat';
 import ScreenShareIcon from '@mui/icons-material/ScreenShare';
 import StopScreenShareIcon from '@mui/icons-material/StopScreenShare'
-const server_url = "http://localhost:8080/"
+const server_url = server;
 let connections = {};
 export default function Videomeet() {
   var socketRef = useRef();
