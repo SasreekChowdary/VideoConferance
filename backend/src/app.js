@@ -6,13 +6,14 @@ import {Server} from "socket.io";
 import "dotenv/config";
 import userroutes from "./routes/routes.js";
 import { connectToSocket } from "./controllers/socket.controllers.js";
+import fserver from "../enivonment.js";
 const app = express();
 const server = createServer(app);
 const io = connectToSocket(server);
 app.get("/",(req,res)=>{
     res.json({"message":"basePage"});
 })
-app.use(cors({origin : process.env.CLIENT_URL || 'http://localhost:5173'}))
+app.use(cors({origin : process.env.CLIENT_URL || fserver}))
 app.use(express.json());
 app.use(express.urlencoded({extended : true}));
 app.use("/",userroutes);
