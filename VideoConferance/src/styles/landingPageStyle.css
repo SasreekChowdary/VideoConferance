@@ -1,0 +1,100 @@
+.container{
+    width : 100vw;
+    height : 100vh;
+    background-image: url("../assets/bg.jpg");
+    background-size: cover;
+    display: flex;
+    flex-wrap: wrap;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    height: 5vh;
+    width: 100vw;
+}
+.navHeader h2{
+    font-size: clamp(1.5rem,1rem + 2vw , 2.3rem);
+    padding-left: 0.75rem;
+    padding-top: 0.5rem;
+    font-weight: 550;
+}
+.navHeader h2 span{
+    color: orange;
+}
+.navList{
+    display:flex ;
+    gap: 5rem;
+    padding: 0.5rem;
+    font-weight: 450;
+    margin-right: 0.5rem;
+    font-size: clamp(.75rem,1rem + .5vw , 1.5rem);
+}
+.navList button{
+  
+  background-color: transparent;
+  color: rgb(114, 109, 109);
+  border: none;
+  margin: 0;
+  font: inherit;
+  cursor: pointer;
+  display: inline-block;
+  padding-bottom: 2rem;
+}
+.navList button:hover{
+    color:rgb(29, 27, 27);
+}
+.heroLeft{
+    color : black;
+    padding-top: 10rem;
+    padding-left: 1.5rem;
+    
+}
+.heroLeft h3{
+    font-size: clamp(1.5rem, 1rem + 2vw,3rem);
+    margin-bottom:2rem ;
+    font-weight: 500;
+    padding: 0.5rem
+
+}
+.heroLeft h3 span{
+    color: orange;
+    font-weight:540;
+    h2 {
+  
+  font-size: clamp(1.5rem, 1rem + 2vw, 4rem);
+}   
+}
+.heroLeft h5{
+    font-size: clamp(0.75rem,1rem + .5vw , 2rem);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+.heroLeft button {
+    font-size: clamp(0.75rem,1rem + .5vw , 2.2rem);;
+    border-radius: 0.5rem;
+    background-color: white;
+    color:black;
+    font-weight: 500;
+    cursor: pointer;
+    border: 0.2rem solid orange;
+
+}
+.heroLeft button:hover{
+    background-color: orange;
+    transition: 0.01s;
+}
+.mainContainer{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width:100vw;
+}
+.heroRight img{
+    
+  
+  height: 50vh;
+}
+.heroLeft button a{
+    text-decoration: none;
+    color: black;
+}

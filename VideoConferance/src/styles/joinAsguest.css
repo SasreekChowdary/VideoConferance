@@ -1,0 +1,14 @@
+.mainContainer{
+    background-image: url("../assets/bg.jpg");
+    background-size: contain;
+    height: 100vh;
+    width:100vw;
+}
+.heroRight{
+    position : absolute;
+    right: 0;
+    top: 25%;
+}
+.joinRoom{
+    margin-bottom: 1.5rem;
+}
