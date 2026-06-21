@@ -13,7 +13,7 @@ const io = connectToSocket(server);
 app.get("/",(req,res)=>{
     res.json({"message":"basePage"});
 })
-app.use(cors({origin : process.env.CLIENT_URL || fserver}))
+app.use(cors({origin : process.env.CLIENT_URL}))
 app.use(express.json());
 app.use(express.urlencoded({extended : true}));
 app.use("/",userroutes);
