@@ -100,15 +100,15 @@ INSTALLATION & SETUP
 
    (or: node server.js)
 
+5. set Production to False:
 
+  in this location VideoConferance/src/environment.js
+  
+  set isProd to False 
 
-5. Open your browser and visit:
+6. Open your browser and visit:
 
    http://localhost:3000
-
-   (Replace 3000 with your configured port number if different.)
-
-
 
 --------------------------------------------------------------------------------
 
